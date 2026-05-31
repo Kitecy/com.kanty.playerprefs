@@ -1,0 +1,26 @@
+{
+    "name": "Kanty.PlayerPrefs.Editor",
+    "rootNamespace": "Kanty.PlayerPrefs.Editor",
+    "references": [
+        "GUID:d098a9abf93cce741a3b112b445ec5c6"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "NEWTONSOFT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.nuget.newtonsoft-json",
+            "expression": "3.2.2",
+            "define": "NEWTONSOFT"
+        }
+    ],
+    "noEngineReferences": false
+}

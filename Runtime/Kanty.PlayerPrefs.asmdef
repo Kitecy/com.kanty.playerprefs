@@ -1,0 +1,22 @@
+{
+    "name": "Kanty.PlayerPrefs",
+    "rootNamespace": "Kanty.PlayerPrefs",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "NEWTONSOFT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.nuget.newtonsoft-json",
+            "expression": "3.2.2",
+            "define": "NEWTONSOFT"
+        }
+    ],
+    "noEngineReferences": false
+}

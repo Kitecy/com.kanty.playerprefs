@@ -1,0 +1,79 @@
+.kanty-root {
+    padding: 6px;
+}
+
+/* ── Add entry card ───────────────────────────────── */
+.kanty-add-bar {
+    background-color: var(--unity-colors-helpbox-background, rgba(255, 255, 255, 0.04));
+    border-color: var(--unity-colors-helpbox-border, rgba(0, 0, 0, 0.35));
+    border-width: 1px;
+    border-radius: 6px;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+.kanty-add-bar__title {
+    -unity-font-style: bold;
+    margin-bottom: 6px;
+    opacity: 0.85;
+}
+
+.kanty-add-button {
+    margin-top: 8px;
+    height: 24px;
+    -unity-font-style: bold;
+}
+
+/* ── Entry rows ───────────────────────────────────── */
+.kanty-row {
+    flex-direction: row;
+    align-items: center;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius: 4px;
+    margin-bottom: 2px;
+}
+
+.kanty-row--odd {
+    background-color: rgba(127, 127, 127, 0.07);
+}
+
+.kanty-row:hover {
+    background-color: var(--unity-colors-highlight-background-hover, rgba(120, 170, 255, 0.12));
+}
+
+.kanty-row__key {
+    -unity-font-style: bold;
+    min-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.kanty-row__value {
+    flex-grow: 1;
+}
+
+.kanty-delete-button {
+    width: 22px;
+    margin-left: 6px;
+    color: rgb(220, 110, 110);
+    -unity-font-style: bold;
+}
+
+.kanty-delete-button:hover {
+    background-color: rgba(220, 110, 110, 0.18);
+}
+
+/* ── Misc ─────────────────────────────────────────── */
+.kanty-empty {
+    margin: 12px;
+    opacity: 0.6;
+    -unity-font-style: italic;
+}
+
+.kanty-json {
+    white-space: normal;
+    opacity: 0.9;
+}
